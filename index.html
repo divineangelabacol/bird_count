@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Route Map Export</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Leaflet CSS -->
+  <link
+    rel="stylesheet"
+    href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+  />
+
+  <style>
+    * {
+      box-sizing: border-box;
+      padding: 0;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f5f5f5;
+    }
+
+    #map-container {
+      position: relative;
+      width: 100%;
+      height: 100vh;
+      background: white;
+      overflow-y: hidden;
+    }
+
+    #map {
+      width: 100%;
+      height: 100%;
+      margin: 0;
+      padding: 0;
+    }
+
+    .export-btn {
+      position: absolute;
+      top: 15px;
+      right: 15px;
+      z-index: 999;
+      padding: 10px 16px;
+      background: #2563eb;
+      color: white;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 14px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    }
+
+    .export-btn:hover {
+      background: #1e40af;
+    }
+
+    .legend {
+      z-index: 1000;
+    }
+
+    #legend-container {
+      position: sticky;
+      bottom: 32px;
+      left: 20px;
+      z-index: 999;
+      background: white;
+      padding: 15px;
+      border-radius: 5px;
+      box-shadow: 0 0 15px rgba(0,0,0,0.2);
+      font-family: Arial, sans-serif;
+      font-size: 14px;
+      width: 250px;
+    }
+
+    .spectrum-bar {
+      height: 30px;
+      background: linear-gradient(to right, rgb(172, 169, 255), rgb(130, 118, 255), rgb(88, 76, 255), rgb(54, 28, 255), rgb(36, 19, 255), rgb(18, 10, 255));
+      border: 1px solid #ccc;
+      border-radius: 3px;
+      margin: 10px 0 5px 0;
+    }
+
+    .spectrum-labels {
+      display: flex;
+      justify-content: space-between;
+      font-size: 12px;
+      color: #666;
+    }
+
+    .title {
+      font-size: 16px;
+      text-align: center;
+      position: sticky;
+      top: 0;
+      left: 0;
+      right: 0;
+      background: white;
+      padding: 8px 0;
+    }
+  </style>
+</head>
+<body>
+  <div id="map-container">
+    <!-- <button class="export-btn" onclick="exportPNG()">Export PNG</button> -->
+    <!-- <h1 class="title">Sites: From Near 1575 Francisco zulueta st., Koranadal City to Near kcc Mall of Marbel close to zone III</h1> -->
+    <div id="map">
+    </div>
+    <div id="legend-container"></div>
+  </div>
+
+  <!-- Leaflet JS -->
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+  <!-- html2canvas -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+
+  <script src="script.js"></script>
+</body>
+</html>
