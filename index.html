@@ -75,6 +75,44 @@
       width: 250px;
     }
 
+    #sites-info-container {
+      position: absolute;
+      top: 20px;
+      right: 20px;
+      z-index: 999;
+      background: white;
+      padding: 15px;
+      border-radius: 5px;
+      box-shadow: 0 0 15px rgba(0,0,0,0.2);
+      font-family: Arial, sans-serif;
+      font-size: 13px;
+      max-width: 320px;
+      max-height: 80vh;
+      overflow-y: auto;
+    }
+
+    #sites-info-container h3 {
+      margin: 0 0 10px 0;
+      padding: 0;
+      font-size: 16px;
+    }
+
+    .site-item {
+      padding: 8px 0;
+      border-bottom: 1px solid #e0e0e0;
+      font-size: 12px;
+      line-height: 1.4;
+    }
+
+    .site-item:last-child {
+      border-bottom: none;
+    }
+
+    .site-number {
+      font-weight: bold;
+      color: #2563eb;
+    }
+
     .spectrum-bar {
       height: 30px;
       background: linear-gradient(to right, rgb(172, 169, 255), rgb(130, 118, 255), rgb(88, 76, 255), rgb(54, 28, 255), rgb(36, 19, 255), rgb(18, 10, 255));
@@ -109,6 +147,7 @@
     <div id="map">
     </div>
     <div id="legend-container"></div>
+    <div id="sites-info-container"></div>
   </div>
 
   <!-- Leaflet JS -->
